@@ -8,15 +8,12 @@ I'm building applied AI, data systems, and quantitative research tools.
 
 - **[TalkGrade](https://talkgrade.com)**: AI-powered speaking feedback for English learners, starting with TOEFL iBT Speaking. It combines speech recognition, rubric-guided LLM scoring, and personalized feedback to help learners understand what went wrong and how to improve.
 - **PatternLab**: a quantitative market analysis tool for finding recurring price patterns and examining what happened after similar setups in the past. It brings together similarity search, technical patterns, macro factors, and historical backtesting, with natural-language summaries for multi-asset review. [Demo](https://youtu.be/P13LC6G7PQg)
-- **[SemSearch](https://github.com/kuanlinb/semsearch)**: file search for macOS that finds files by meaning, not filename, across languages. It runs on the Mac itself with bge-m3 embeddings and Vision OCR, and can use a GPU on another machine to rerank results. On a public test set of 76 questions it puts the right file first for 60. [Demo](https://youtu.be/FPExL5MBMQY)
-- **[AgentOTP](https://github.com/kuanlinb/agentotp)**: a self-hosted 2FA vault for AI agents on Cloudflare Workers. An agent asks for a code over MCP or REST, and I approve it on my phone with a passkey. It comes with a written [threat model](https://github.com/kuanlinb/agentotp/blob/main/THREAT_MODEL.md).
-- **[colab-autostop](https://github.com/kuanlinb/colab-autostop)**: runs unattended Google Colab jobs that upload their own results and release their own VM when they finish, hang or reach a time cap.
+- **[SemSearch](https://github.com/kuanlinb/semsearch)**: file search for macOS that finds files by meaning, not filename, across languages. It runs on the Mac itself, with bge-m3 embeddings and Vision OCR. [Demo](https://youtu.be/FPExL5MBMQY)
+- **[AgentOTP](https://github.com/kuanlinb/agentotp)**: a self-hosted 2FA vault for AI agents. An agent asks for a code, and I approve it on my phone with a passkey.
 
-### Merged open source contributions
+### Open source
 
-- **[Hugging Face PEFT #4297](https://github.com/huggingface/peft/pull/4297)**: found that the AdaLoRA MetaMathQA benchmark used a 16 times smaller scaling factor than the LoRA entry it is compared with, and fixed the setting. In my runs test accuracy went from 36.2% to 41.4%.
-- **[QuantLib-SWIG #966](https://github.com/lballabio/QuantLib-SWIG/pull/966)**: made QuantLib's GARCH(1,1) volatility model available through the SWIG bindings, with a Python test.
-- **[yfinance #3088](https://github.com/ranaroussi/yfinance/pull/3088)**: deprecated `Ticker.fast_info`.
+Contributor to [Hugging Face PEFT](https://github.com/huggingface/peft/pull/4297), [QuantLib-SWIG](https://github.com/lballabio/QuantLib-SWIG/pull/966), and [yfinance](https://github.com/ranaroussi/yfinance/pull/3088).
 
 ### Stack
 
